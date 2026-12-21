@@ -1,6 +1,6 @@
 # 캐릭터 아트워크 및 명칭
 
-[MIT 라이선스](./LICENSE)의 적용 범위에서 제외되는 항목은 세 가지입니다.
+[MIT-AIR v1.1 라이선스](./LICENSE)의 적용 범위에서 제외되는 항목은 세 가지입니다.
 
 1. `hooks/miku-layers.js`에 담긴, AI로 생성한 2019 스노우 프린세스 유키미쿠 벡터 일러스트
 2. 캐릭터 명칭 Hatsune Miku, Snow Miku, 유키미쿠, 初音ミク, 雪ミク
@@ -16,7 +16,7 @@ Hatsune Miku, 初音ミク, Piapro는 Crypton Future Media, INC.의 등록상표
 
 ## Character artwork and names
 
-The [MIT License](./LICENSE) excludes the following:
+The [MIT-AIR License v1.1](./LICENSE) excludes the following:
 
 1. The AI-generated 2019 Snow Princess Snow Miku vector illustration in `hooks/miku-layers.js`
 2. The character names Hatsune Miku, Snow Miku, 유키미쿠, 初音ミク, and 雪ミク
